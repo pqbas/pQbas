@@ -12,7 +12,6 @@ Find my work on [GitHub](https://github.com/pqbas),
 
 ### What I build
 
-- [langchain-kapso](https://github.com/pqbas/langchain-kapso) · Put any LangGraph agent on WhatsApp
 - [Bankai](https://github.com/pqbas/bankai) · Bank assistant powered by AI for card support
 - [Argos](https://github.com/pqbas/argos) · Real-time crop counting on field robots
 
