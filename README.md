@@ -11,7 +11,7 @@ Find my work on [GitHub](https://github.com/pqbas),
 
 - [Bankai](https://github.com/pqbas/bankai) · Bank assistant powered by AI for card support
 - [Argos](https://github.com/pqbas/argos) · Real-time crop counting on field robots
-- [Telescope](https://github.com/pqbas/telescope) · Open source data labeling tool for computer vision
+- [Canvas](https://github.com/pqbas/canvas) · Open source data labeling tool for computer vision
 
 ### Links
 
