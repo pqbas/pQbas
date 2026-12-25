@@ -9,6 +9,7 @@ Find my work on [GitHub](https://github.com/pqbas),
 
 ### What I build
 
+- [Bifrost](https://github.com/pqbas/bifrost) · Draw your cloud architecture, deploy it in one click and push it to GitHub
 - [Bankai](https://github.com/pqbas/bankai) · Bank assistant powered by AI for card support
 - [Argos](https://github.com/pqbas/argos) · Real-time crop counting on field robots
 - [Canvas](https://github.com/pqbas/canvas) · Open source data labeling tool for computer vision
